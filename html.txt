@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>My First Bootstrap Page </title>
+   <link
+href = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+   rel = "stylesheet">
+</head>
+<body>
+   <h1 class = "text-primary text-center">
+  Welcome to Bootstrap
+  </h1>
+</body>
+</html>
